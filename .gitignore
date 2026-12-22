@@ -1,0 +1,14 @@
+# Ambiente virtual Python
+.venv/
+
+# Arquivos de cache do Python
+__pycache__/
+*.pyc
+
+# Arquivo temporário da base de dados
+dados/insurance.tmp.csv
+
+# Credenciais e configurações sensíveis
+.env
+.env.*
+.streamlit/secrets.toml
