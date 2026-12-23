@@ -317,6 +317,7 @@ def consultation(records):
 
 
 def main():
+    st.title("Insurance — Sistema de Análise de Dados")
     st.sidebar.markdown("## Insurance Analytics")
     page = st.sidebar.radio("Navegação", ["Dashboard", "Cadastro", "Consulta"], key="page")
 
